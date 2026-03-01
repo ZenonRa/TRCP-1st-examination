@@ -5,9 +5,9 @@
 🚀 Быстрый старт
 1. Клонировать репозиторий
 git clone https://github.com/ZenonRa/TRCP-1st-examination
-cd fastapi-kr1
 
-2. Создать виртуальное окружение
+
+3. Создать виртуальное окружение
 python -m venv venv
 
 Windows:
